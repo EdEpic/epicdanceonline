@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="EPIC DANCE ONLINE — танцевальные занятия в Дананге и индивидуально онлайн с Epic Ed.">
+  <title>EPIC DANCE ONLINE — танцуй по-своему</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="EPIC DANCE ONLINE home"><span class="mark">E</span><span>EPIC DANCE<small>ONLINE</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#classes" data-i18n="navClasses">Направления</a>
+      <a href="#about" data-i18n="navAbout">Обо мне</a>
+      <a href="#prices" data-i18n="navPrices">Цены</a>
+      <a href="#contact" data-i18n="navContact">Контакты</a>
+    </nav>
+    <div class="top-actions"><div class="lang-switch" aria-label="Language"><button class="lang active" data-lang="ru">RU</button><span>/</span><button class="lang" data-lang="en">EN</button></div><a class="top-cta" href="#contact" data-i18n="topCta">Начать танцевать <span>↗</span></a></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span data-i18n="eyebrow">Танцы в Дананге · онлайн по всему миру</span></div>
+        <h1 data-i18n-html="heroTitle">Почувствуй<br>себя <em>в движении.</em></h1>
+        <p class="hero-lead" data-i18n="heroLead">Танцы — не про идеальные шаги. Они про удовольствие, смелость пробовать и себя настоящего.</p>
+        <div class="mode-switch" role="tablist" aria-label="Choose class format">
+          <button class="mode-tab active" role="tab" aria-selected="true" data-mode="offline"><span class="tab-icon">↗</span><span><b data-i18n="offlineTab">Офлайн · Дананг</b><small data-i18n="offlineSub">Танцуем вместе в студии</small></span><span class="tab-arrow">↗</span></button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode="online"><span class="tab-icon">◎</span><span><b data-i18n="onlineTab">Онлайн · один на один</b><small data-i18n="onlineSub">Персональные занятия откуда угодно</small></span><span class="tab-arrow">↗</span></button>
+        </div>
+        <div class="hero-buttons"><a class="button button-lime" href="#contact" data-whatsapp data-i18n="heroCta">Записаться на занятие <span>↗</span></a><a class="text-link hero-more" href="#classes" data-i18n="heroMore">Выбрать направление <span>↓</span></a></div>
+        <div class="hero-note"><span class="note-star">✳</span><span data-i18n="heroNote">Можно с нуля. Можно просто прийти и попробовать.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="My%20foto.JPEG" alt="Epic Ed, dance teacher and choreographer"></div>
+        <canvas class="hero-fx" aria-hidden="true"></canvas>
+        <div class="photo-label"><span class="label-line"></span><span data-i18n="photoLabel">ТВОЁ ТЕЛО УЖЕ ЗНАЕТ, КАК ТАНЦЕВАТЬ</span></div>
+        <div class="round-stamp"><span data-i18n="stampTop">MOVE</span><b>★</b><span data-i18n="stampBottom">YOUR WAY</span></div>
+        <div class="visual-index">01 <span>—</span> 02</div>
+      </div>
+      <div class="hero-bottom"><span>ĐÀ NẴNG · VIETNAM</span><span data-i18n="scroll">ЛИСТАЙТЕ, БУДЕТ ИНТЕРЕСНО ↓</span><span>EST. 1997</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Dance styles"><div class="ticker-track"><span>SOLO LATINA <i>✳</i> ARGENTINE TANGO <i>✳</i> EPIC DANCE <i>✳</i> YOUR OWN RHYTHM <i>✳</i> SOLO LATINA <i>✳</i> ARGENTINE TANGO <i>✳</i> EPIC DANCE <i>✳</i></span></div></section>
+
+    <section class="section classes-section" id="classes" data-mode-section="offline">
+      <div class="section-head"><div><div class="eyebrow dark-eyebrow"><span class="live-dot"></span><span data-i18n="classEyebrow">НАЙДИ СВОЙ РИТМ</span></div><h2 data-i18n-html="classTitle">Три направления.<br><em>Одна ты.</em></h2></div><div class="section-aside" data-i18n="classAside">Начинать можно без опыта и без партнёра. Помогу выбрать стиль под твой характер и настроение.</div></div>
+      <div class="class-grid">
+        <article class="class-card card-latina"><div class="card-top"><span>01 / SOLO</span><span class="card-spark">✳</span></div><div class="card-bottom"><h3 data-i18n="latinaTitle">Соло-латино</h3><p data-i18n="latinaText">Латинские ритмы, женственная пластика и энергия, которая остаётся с тобой после занятия.</p><span class="card-tag" data-i18n="latinaTag">БЕЗ ПАРТНЁРА · ДЛЯ ВСЕХ УРОВНЕЙ</span></div></article>
+        <article class="class-card card-tango"><div class="card-top"><span>02 / CONNECTION</span><span class="card-spark">✳</span></div><div class="card-bottom"><h3 data-i18n="tangoTitle">Аргентинское танго</h3><p data-i18n="tangoText">Диалог в движении, музыкальность и контакт. Начнём с базовых шагов и найдём свой язык танго.</p><span class="card-tag" data-i18n="tangoTag">МУЗЫКА · КОНТАКТ · ИМПРОВИЗАЦИЯ</span></div></article>
+        <article class="class-card card-epic"><div class="card-top"><span>03 / YOUR STYLE</span><span class="card-spark">✳</span></div><div class="card-bottom"><h3>EPIC DANCE</h3><p data-i18n="epicText">Современный и уличный танец: хип-хоп, стрит-джаз и другие стили. Больше свободы, характера и твоего собственного движения.</p><span class="card-tag" data-i18n="epicTag">СОВРЕМЕННОЕ + УЛИЧНЫЕ СТИЛИ</span></div></article>
+      </div>
+      <div class="schedule-band"><div class="schedule-icon">◷</div><div><b data-i18n="scheduleTitle">Расписание в Дананге</b><p data-i18n="scheduleText">Расписание групп меняется — напишите, и я подскажу ближайшие занятия и свободные места.</p></div><a href="#contact" data-whatsapp class="arrow-link" data-i18n="scheduleLink">Уточнить расписание <span>↗</span></a></div>
+    </section>
+
+    <section class="online-band mode-hidden" id="online-info" data-mode-section="online"><div class="online-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">ED<span>✳</span></div><span class="art-word art-word-one">MOVE</span><span class="art-word art-word-two">ANYWHERE</span></div><div class="online-copy"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="onlineEyebrow">ТВОЙ ТАНЦЕВАЛЬНЫЙ ЗАЛ — ГДЕ УГОДНО</span></div><h2 data-i18n-html="onlineTitle">Включи музыку.<br><em>Я рядом.</em></h2><p data-i18n="onlineText">Индивидуальные онлайн-занятия в удобном для тебя темпе. Разберём движения, поработаем над техникой и соберём программу под твои цели — прямо у тебя дома.</p><ul class="check-list"><li data-i18n="onlineBullet1">Персонально, один на один</li><li data-i18n="onlineBullet2">Для любого уровня и возраста</li><li data-i18n="onlineBullet3">Расписание подбираем вместе</li></ul><a href="#prices" class="button button-outline" data-i18n="onlineCta">Посмотреть онлайн-цены <span>↘</span></a></div></section>
+
+    <section class="section about-section" id="about"><div class="about-image"><img src="My%20foto.JPEG" alt="Epic Ed — профессиональный танцор, педагог и хореограф"><div class="experience-badge"><strong>29</strong><span data-i18n="yearsLabel">ЛЕТ В ТАНЦЕ</span><i>✳</i></div></div><div class="about-copy"><div class="eyebrow dark-eyebrow"><span class="live-dot"></span><span data-i18n="aboutEyebrow">ПРИВЕТ, Я EPIC ED</span></div><h2 data-i18n-html="aboutTitle">Я верю, что<br>танцевать <em>может каждый.</em></h2><p data-i18n="aboutP1">Я Epic Ed — профессиональный танцор, педагог и хореограф. Танцую с 1997 года. За это время прошёл путь от бальных танцев и выступлений в TODES до уличных, современных и социальных направлений.</p><p data-i18n="aboutP2">Окончил Пермский институт искусства и культуры по специальности «Педагог и руководитель хореографического коллектива». Преподавал сальсу, бачату и аргентинское танго, а в Москве поставил 87 свадебных танцев.</p><p data-i18n="aboutP3">Мои занятия — место, где можно ошибаться, задавать любые вопросы и много смеяться. Не нужно быть «танцующим человеком». Достаточно прийти — и постепенно почувствовать, как получается.</p><div class="stats-row"><div><b>100<span>+</span></b><small data-i18n="statEvents">СОЗДАННЫХ СОБЫТИЙ</small></div><div><b>87</b><small data-i18n="statWeddings">СВАДЕБНЫХ ТАНЦЕВ</small></div><div><b>1997</b><small data-i18n="statSince">ГОД НАЧАЛА ПУТИ</small></div></div><div class="signature">Буду рад знакомству! <span>— Эдуард</span></div></div></section>
+
+    <section class="reviews-section"><div class="section-head review-head"><div><div class="eyebrow"><span class="live-dot"></span><span data-i18n="reviewsEyebrow">СЛОВА УЧЕНИКОВ</span></div><h2 data-i18n-html="reviewsTitle">Лучше всего<br>расскажут <em>они.</em></h2></div><div class="review-count">01 — 02<br><span data-i18n="reviewCount">ОТЗЫВА</span></div></div><div class="review-grid"><article class="review-card"><div class="review-stars">★★★★★</div><blockquote data-i18n="review1">«Эд, ну я в восторге от танго! Очень понравилось, как ты объясняешь и показываешь. Когда следующий урок? Пока не уехала, хочу ещё походить»</blockquote><div class="review-by"><span class="review-avatar">Т</span><span><b data-i18n="reviewer1">Ученица танго</b><small>ĐÀ NẴNG · ARGENTINE TANGO</small></span><span class="quote-mark">“</span></div></article><article class="review-card review-accent"><div class="review-stars">★★★★★</div><blockquote data-i18n="review2">«Я сходила на первое занятие по Соло Латина и мне очень понравилось. Реально кайф, понятно объясняет и видно, что наслаждается танцами и уроком. Рекомендую!»</blockquote><div class="review-by"><span class="review-avatar">А</span><span><b data-i18n="reviewer2">Ученица Соло Латина</b><small>ĐÀ NẴNG · SOLO LATINA</small></span><span class="quote-mark">“</span></div></article></div></section>
+
+    <section class="section prices-section" id="prices"><div class="section-head"><div><div class="eyebrow dark-eyebrow"><span class="live-dot"></span><span data-i18n="priceEyebrow">ПРОЗРАЧНО И БЕЗ СЮРПРИЗОВ</span></div><h2 data-i18n-html="priceTitle">Выбирай свой<br><em>формат.</em></h2></div><div class="price-tabs" role="tablist"><button class="price-tab active" data-price-mode="offline" data-i18n="offlinePriceTab">Офлайн · VND</button><button class="price-tab" data-price-mode="online" data-i18n="onlinePriceTab">Онлайн · USD</button></div></div>
+      <div class="price-grid" data-price-panel="offline">
+        <article class="price-card"><span class="price-kicker" data-i18n="trial">ПОПРОБОВАТЬ</span><h3 data-i18n="trialLesson">Пробное занятие</h3><div class="price-amount">150 000 <small>VND</small></div><p data-i18n="trialDesc">Первый шаг — самый важный. Давай познакомимся и потанцуем.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <article class="price-card"><span class="price-kicker" data-i18n="regular">ГРУППОВЫЕ</span><h3 data-i18n="singleLesson">Разовое занятие</h3><div class="price-amount">300 000 <small>VND</small></div><p data-i18n="singleDesc">Одно занятие в группе — когда удобно тебе.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <article class="price-card price-featured"><span class="price-kicker" data-i18n="offlineBestValue">ВЫГОДНЫЙ АБОНЕМЕНТ</span><h3 data-i18n="pack8">Абонемент · 8 занятий</h3><div class="price-amount">2 000 000 <small>VND</small></div><p data-i18n="pack8Desc">Регулярность помогает почувствовать свой прогресс.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <article class="price-card"><span class="price-kicker" data-i18n="moreDance">БОЛЬШЕ ТАНЦЕВ</span><h3 data-i18n="pack12">Абонемент · 12 занятий</h3><div class="price-amount">3 000 000 <small>VND</small></div><p data-i18n="pack12Desc">Больше времени на практику и уверенный рост.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <article class="price-card price-wide"><span class="price-kicker" data-i18n="private">ИНДИВИДУАЛЬНО</span><h3 data-i18n="privateTitle">Персональные занятия</h3><div class="private-options"><div><b data-i18n="onePerson">1 человек</b><strong>1 000 000 <small>VND</small></strong></div><div><b data-i18n="twoPeople">2 человека</b><strong>1 500 000 <small>VND</small></strong></div></div><p data-i18n="privateDesc">Свадебный танец и индивидуальная постановка — стоимость по запросу.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="askDetails">Узнать подробности <span>↗</span></a></article>
+      </div>
+      <div class="price-grid hidden" data-price-panel="online">
+        <article class="price-card"><span class="price-kicker" data-i18n="trial">ПОПРОБОВАТЬ</span><h3 data-i18n="trialLesson">Пробное занятие</h3><div class="price-amount">$25</div><p data-i18n="onlineTrialDesc">45 минут, чтобы познакомиться, определить цели и начать двигаться.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <article class="price-card"><span class="price-kicker" data-i18n="regular">ИНДИВИДУАЛЬНО</span><h3 data-i18n="singleLesson">Разовое занятие</h3><div class="price-amount">$50</div><p data-i18n="onlineSingleDesc">Персональная тренировка один на один в удобное время.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <article class="price-card price-featured"><span class="price-kicker" data-i18n="onlineBestValue">ВЫГОДНО · 1 ЗАНЯТИЕ В ПОДАРОК</span><h3 data-i18n="pack8">Абонемент · 8 занятий</h3><div class="price-amount">$350</div><p data-i18n="onlinePack8Desc">Восемь персональных тренировок, одна из них — в подарок.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <article class="price-card"><span class="price-kicker" data-i18n="moreDance">БОЛЬШЕ ТАНЦЕВ</span><h3 data-i18n="pack12">Абонемент · 12 занятий</h3><div class="price-amount">$550</div><p data-i18n="onlinePack12Desc">Двенадцать персональных тренировок, одна из них — в подарок.</p><a href="#contact" data-whatsapp class="price-link" data-i18n="book">Записаться <span>↗</span></a></article>
+        <div class="online-price-note"><span>◎</span><span data-i18n="onlinePriceNote">Все онлайн-занятия проходят индивидуально. Время занятий согласуем лично.</span></div>
+      </div>
+    </section>
+
+    <section class="location-section mode-hidden" id="location" data-mode-section="offline"><div class="location-copy"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="locationEyebrow">ЖИВЫЕ ВСТРЕЧИ В ДАНАНГЕ</span></div><h2 data-i18n-html="locationTitle">Танцуем<br><em>в Дананге.</em></h2><p data-i18n="locationText">Занятия проходят здесь. Напиши мне, чтобы уточнить актуальное расписание и забронировать место.</p><div class="address"><span class="pin">⌖</span><span>502/34 Đ. 2 Tháng 9,<br>Hòa Cường, Đà Nẵng</span></div><a class="button button-lime" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Fz5vSKWFMnSYAyNY6" data-i18n="mapCta">Открыть на карте <span>↗</span></a></div><a class="map-card" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Fz5vSKWFMnSYAyNY6" aria-label="Open location in Google Maps"><div class="map-grid"></div><div class="map-street street-a"></div><div class="map-street street-b"></div><div class="map-street street-c"></div><div class="map-pin"><span>EPIC<br>DANCE</span></div><div class="map-label">HÒA CƯỜNG <span>↗</span></div><div class="map-coordinates">16°02' N&nbsp;&nbsp; 108°13' E</div></a></section>
+
+    <section class="contact-section" id="contact"><div class="contact-top"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="contactEyebrow">ТВОЙ ПЕРВЫЙ ШАГ</span></div><h2 data-i18n-html="contactTitle">Ну что,<br><em>потанцуем?</em></h2><p data-i18n="contactText">Напиши, какой формат тебе интересен, и я помогу выбрать направление и время.</p><a href="#" data-whatsapp class="button button-lime button-large" data-i18n="contactCta">Написать в WhatsApp <span>↗</span></a></div><div class="socials"><a href="https://instagram.com/epicdanceonline" target="_blank" rel="noopener"><span>Instagram</span><b>↗</b></a><a href="https://www.youtube.com/@EpicDanceOnline" target="_blank" rel="noopener"><span>YouTube</span><b>↗</b></a><a href="https://tiktok.com/@epicdanceonline" target="_blank" rel="noopener"><span>TikTok</span><b>↗</b></a><a href="https://t.me/edepic" target="_blank" rel="noopener"><span>Telegram</span><b>↗</b></a><a href="https://discord.gg/SSTbBnRr3X" target="_blank" rel="noopener"><span>Discord</span><b>↗</b></a></div></section>
+  </main>
+  <footer class="footer"><a class="wordmark footer-mark" href="#top"><span class="mark">E</span><span>EPIC DANCE<small>ONLINE</small></span></a><span data-i18n="footerText">Танцуй по-своему. Где угодно.</span><span>© EPIC DANCE ONLINE · 2026</span><a href="#top" class="back-top" data-i18n="backTop">НАВЕРХ ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
