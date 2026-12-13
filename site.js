@@ -25,7 +25,7 @@ function bindTrack(tryPlay){const box=document.querySelector('.media-bar');if(!b
         finished=true;
         try {sessionStorage.setItem(key,String(Date.now()+1800000));}catch{}
         void send({action:"report",ticket}).catch(()=>{});
-      },25100);
+      },10100);
     } catch {}
   };
   document.addEventListener("visibilitychange",()=>void start());
