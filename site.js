@@ -9,7 +9,7 @@ function bindTrack(tryPlay){const box=document.querySelector('.media-bar');if(!b
   const key="edo:visit-alert:until";
   try {if(Number(sessionStorage.getItem(key))>Date.now())return;}catch{return;}
   let generation=0,timer,finished=false;
-  const send=(payload)=>fetch("/__visit-notify",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"omit",referrerPolicy:"no-referrer",body:JSON.stringify({page,lang:document.documentElement.lang,...payload})});
+  const send=(payload)=>fetch("/__visit-notify",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"omit",referrerPolicy:"origin",body:JSON.stringify({page,lang:document.documentElement.lang,...payload})});
   const cancel=()=>{generation++;clearTimeout(timer);};
   const start=async()=>{
     cancel();
